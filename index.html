@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0f5">
+  <meta name="description" content="A little birthday universe made with love for Sania.">
+  <title>For Sania ♡ A Little Surprise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Pacifico&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="sparkle-layer" aria-hidden="true"></div>
+  <div class="progress-track"><span id="progressBar"></span></div>
+
+  <main>
+    <section class="screen hero active" id="welcome">
+      <div class="tiny-label">✦ A VERY IMPORTANT DELIVERY ✦</div>
+      <div class="hero-sticker" aria-label="A cute cartoon surprise mascot">
+        <div class="mascot-face"><span class="hair"></span><span class="eye eye-left"></span><span class="eye eye-right"></span><span class="cheek cheek-left"></span><span class="cheek cheek-right"></span><span class="mouth"></span></div>
+        <span class="mascot-caption">SHINCHAN'S SECRET MISSION</span>
+      </div>
+      <p class="eyebrow">Psst… Sano! Someone has a message for you</p>
+      <h1>Hey, <span>Saniaaa!</span></h1>
+      <p class="hero-copy">A tiny little corner of the internet has been made just for you. And no, you cannot escape this much affection. 😌💗</p>
+      <button class="primary-btn" data-next="gift">Open your surprise <span>♡</span></button>
+      <div class="floating-note">Made with friendship, chaos & glitter ✨</div>
+    </section>
+
+    <section class="screen gift-screen" id="gift">
+      <div class="section-kicker">MISSION 01 · THE MYSTERY BOX</div>
+      <h2>Shinchan has brought<br><span>a special package!</span></h2>
+      <p class="muted">Tap the gift. But careful… it might be full of love (and insults).</p>
+      <button class="gift-box" id="giftBox" aria-label="Open the gift">
+        <span class="gift-bow"></span><span class="gift-lid"></span><span class="gift-body"></span><span class="gift-ribbon"></span><span class="gift-spark">✦</span>
+      </button>
+      <p class="tap-hint" id="giftHint">TAP TO UNWRAP 🎀</p>
+      <button class="text-btn hidden" id="giftContinue" data-next="birthday">Continue the chaos →</button>
+    </section>
+
+    <section class="screen birthday-screen" id="birthday">
+      <div class="section-kicker">MISSION 02 · IT'S YOUR DAY</div>
+      <div class="confetti-zone" aria-hidden="true">✦　♡　✧　♡　✦</div>
+      <p class="script-line">The day the world got</p>
+      <h2 class="big-birthday">S A N I A !</h2>
+      <div class="cake-wrap">
+        <div class="cake-candles"><i></i><i></i><i></i></div>
+        <div class="flame-row"><b>✦</b><b>✦</b><b>✦</b></div>
+        <div class="cake-top"></div><div class="cake-middle"></div><div class="cake-bottom"></div>
+      </div>
+      <h3>Happiest Birthday, meri chotti bhens! 🥹💗</h3>
+      <p class="muted">Make a wish. Shinchan promises not to tell anyone. 🤫</p>
+      <button class="primary-btn" data-next="song-note">I made a wish ✨</button>
+    </section>
+
+    <section class="screen" id="song-note">
+      <div class="section-kicker">A LITTLE PAUSE · A LITTLE MAGIC</div>
+      <div class="music-card">
+        <div class="vinyl">♫</div>
+        <p class="eyebrow">A song-shaped placeholder</p>
+        <h2>One song, just for you 🎧</h2>
+        <p class="muted">The music player will be added when the song file is ready. For now, let's keep the surprise going.</p>
+        <span class="coming-soon">MUSIC COMING SOON ♡</span>
+      </div>
+      <button class="primary-btn" data-next="memories">Show me our memories →</button>
+    </section>
+
+    <section class="screen memories-screen" id="memories">
+      <div class="section-kicker">MISSION 03 · THE MEMORY LANE</div>
+      <h2>Proof that we are<br><span>adorably chaotic.</span></h2>
+      <p class="muted">A few moments with my favourite headache. Tap a photo to see it bigger.</p>
+      <div class="gallery">
+        <button class="photo-card photo-tall" data-photo="assets/photos/photo-1.webp"><img src="assets/photos/photo-1.webp" alt="A memory together, photo one"><span>Partners in crime ♡</span></button>
+        <button class="photo-card" data-photo="assets/photos/photo-2.webp"><img src="assets/photos/photo-2.webp" alt="A memory together, photo two"><span>Double trouble ✨</span></button>
+        <button class="photo-card" data-photo="assets/photos/photo-3.webp"><img src="assets/photos/photo-3.webp" alt="A memory together, photo three"><span>Same madness, new day</span></button>
+        <button class="photo-card photo-tall" data-photo="assets/photos/photo-4.webp"><img src="assets/photos/photo-4.webp" alt="A memory together, photo four"><span>My forever nuisance 😭</span></button>
+      </div>
+      <button class="primary-btn" data-next="nicknames">Next, you silly human →</button>
+    </section>
+
+    <section class="screen" id="nicknames">
+      <div class="section-kicker">MISSION 04 · CLASSIFIED FRIENDSHIP FILE</div>
+      <h2>Known aliases of<br><span>one legendary girl.</span></h2>
+      <p class="muted">Shinchan has uncovered some highly confidential names…</p>
+      <div class="nickname-cloud">
+        <span class="nick nick-one">Sano 💗</span><span class="nick nick-two">Moti Bhens 🐃</span>
+        <span class="nick nick-three">Chotti Bhens 🎀</span><span class="nick nick-four">Churrail 👻</span>
+        <span class="nick nick-five">Sultana 👑</span>
+      </div>
+      <div class="classified">STATUS: TOO PRECIOUS TO REPLACE<br>ANNOYANCE LEVEL: MAXIMUM 😌</div>
+      <button class="primary-btn" data-next="letter">Open your letter 💌</button>
+    </section>
+
+    <section class="screen letter-screen" id="letter">
+      <div class="section-kicker">MISSION 05 · FROM MY HEART (UNFORTUNATELY)</div>
+      <div class="letter-paper">
+        <div class="letter-stamp">♡</div>
+        <p class="letter-dear">My dear friend oh my nemesis 😁😁</p>
+        <p>of course you are 😆</p>
+        <p>you came to my life like a surprise how will i survive</p>
+        <p>You being one of the most beautiful person for me in the world 🥰</p>
+        <p>You are one of those who kept by my side when i needed</p>
+        <p>Dear Bestie 😌<br>Happiest Birthday to you</p>
+        <p>Meri chotti bhens moti bhens</p>
+        <p>Sometimes no no everytime i just want to beat you 😆😁😌 ahhh just thinking about it makes me feel happy</p>
+        <p>You will have to bear me for forever<br>hahahahhahaha</p>
+        <p class="urdu-joke">Peet dun tumhe koi aesa kaam hu jaye<br>Jab me tujhe maarun tu be araam hu jaye 😜</p>
+        <p class="letter-end">Forever your favourite problem,<br><span>your bestie ♡</span></p>
+      </div>
+      <button class="primary-btn" data-next="finale">One last surprise…</button>
+    </section>
+
+    <section class="screen finale-screen" id="finale">
+      <div class="finale-hearts">♡　✦　♡　✧　♡</div>
+      <div class="section-kicker">FINAL MISSION · COMPLETED</div>
+      <p class="script-line">Happy Birthday to youuuu</p>
+      <h1 class="final-title">Happy Birthday<br><span>to Saniaaaaaa!</span></h1>
+      <div class="birthday-chant">
+        <p>Happy Birthday meri Nikammi dost…</p>
+        <p>Happy Birthday to you! 🎂</p>
+      </div>
+      <p class="final-note">May your days be full of laughter, your dreams find their way to you, and may you always have someone to annoy you. (Me. Obviously.) 😌</p>
+      <div class="final-sign">Love you, you absolute churrail. 💗</div>
+      <button class="text-btn" id="replay">↻ Replay the surprise</button>
+      <div class="end-sparkle">✨ 🎀 🦋 💖 ✨</div>
+    </section>
+  </main>
+
+  <div class="photo-modal" id="photoModal" role="dialog" aria-modal="true" aria-label="Photo preview"><button id="closeModal" aria-label="Close photo">×</button><img id="modalImage" alt="Expanded memory"></div>
+  <div class="toast" id="toast">Shinchan says: no screenshots until the end! 😜</div>
+  <script src="script.js"></script>
+</body>
+</html>
