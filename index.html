@@ -26,7 +26,7 @@
       <p class="eyebrow">Psst… Sano! Someone has a message for you</p>
       <h1>Hey, <span>Saniaaa!</span></h1>
       <p class="hero-copy">A tiny little corner of the internet has been made just for you. And no, you cannot escape this much affection. 😌💗</p>
-      <button class="primary-btn" data-next="gift">Open your surprise <span>♡</span></button>
+      <button class="primary-btn" id="startSurprise">Open your surprise <span>♡</span></button>
       <div class="floating-note">Made with friendship, chaos & glitter ✨</div>
     </section>
 
@@ -64,24 +64,11 @@
         <h2>Snowman by Sia ☃️</h2>
         <p class="muted">A birthday soundtrack moment, just for you. Press play when you're ready. 💗</p>
         <div class="video-frame">
-          <iframe src="https://www.youtube-nocookie.com/embed/J_QGZspO4gg?rel=0" title="Sia - Snowman official music video" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          <iframe id="birthdaySong" src="about:blank" title="Sia - Snowman" loading="eager" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
         </div>
         <span class="coming-soon">PRESS PLAY & ENJOY ♡</span>
       </div>
-      <button class="primary-btn" data-next="memories">Show me our memories →</button>
-    </section>
-
-    <section class="screen memories-screen" id="memories">
-      <div class="section-kicker">MISSION 03 · THE MEMORY LANE</div>
-      <h2>Proof that we are<br><span>adorably chaotic.</span></h2>
-      <p class="muted">A few moments with my favourite headache. Tap a photo to see it bigger.</p>
-      <div class="gallery">
-        <button class="photo-card photo-tall" data-photo="assets/photos/photo-1.webp"><img src="assets/photos/photo-1.webp" alt="A memory together, photo one"><span>Partners in crime ♡</span></button>
-        <button class="photo-card" data-photo="assets/photos/photo-2.webp"><img src="assets/photos/photo-2.webp" alt="A memory together, photo two"><span>Double trouble ✨</span></button>
-        <button class="photo-card" data-photo="assets/photos/photo-3.webp"><img src="assets/photos/photo-3.webp" alt="A memory together, photo three"><span>Same madness, new day</span></button>
-        <button class="photo-card photo-tall" data-photo="assets/photos/photo-4.webp"><img src="assets/photos/photo-4.webp" alt="A memory together, photo four"><span>My forever nuisance 😭</span></button>
-      </div>
-      <button class="primary-btn" data-next="nicknames">Next, you silly human →</button>
+      <button class="primary-btn" data-next="nicknames">Continue the surprise →</button>
     </section>
 
     <section class="screen" id="nicknames">
@@ -132,7 +119,7 @@
     </section>
   </main>
 
-  <div class="photo-modal" id="photoModal" role="dialog" aria-modal="true" aria-label="Photo preview"><button id="closeModal" aria-label="Close photo">×</button><img id="modalImage" alt="Expanded memory"></div>
+  
   <div class="toast" id="toast">Shinchan says: no screenshots until the end! 😜</div>
   <script src="script.js"></script>
 </body>
